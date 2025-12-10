@@ -1,0 +1,308 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 220 20% 97%;
+    --foreground: 224 71% 4%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 224 71% 4%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 224 71% 4%;
+
+    --primary: 234 89% 54%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 14% 96%;
+    --secondary-foreground: 224 71% 4%;
+
+    --muted: 220 14% 96%;
+    --muted-foreground: 220 9% 46%;
+
+    --accent: 168 84% 40%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Vibrant feature colors */
+    --coral: 6 85% 60%;
+    --magenta: 330 85% 55%;
+    --orange: 34 86% 51%;
+    --cyan: 180 85% 50%;
+    --sky: 200 90% 60%;
+    --violet: 270 75% 65%;
+    --green: 152 100% 39%;
+
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 234 89% 54%;
+
+    --radius: 0.75rem;
+
+    /* Custom tokens */
+    --gradient-primary: linear-gradient(135deg, hsl(234 89% 54%) 0%, hsl(258 90% 66%) 100%);
+    --gradient-accent: linear-gradient(135deg, hsl(168 84% 40%) 0%, hsl(168 76% 50%) 100%);
+    --gradient-hero: linear-gradient(135deg, hsl(234 89% 54% / 0.1) 0%, hsl(168 84% 40% / 0.1) 100%);
+    --gradient-glass: linear-gradient(135deg, hsl(0 0% 100% / 0.9) 0%, hsl(0 0% 100% / 0.7) 100%);
+    --gradient-coral: linear-gradient(135deg, hsl(6 85% 60%) 0%, hsl(6 85% 70%) 100%);
+    --gradient-magenta: linear-gradient(135deg, hsl(330 85% 55%) 0%, hsl(330 85% 65%) 100%);
+    --gradient-orange: linear-gradient(135deg, hsl(34, 86%, 51%) 0%, hsl(34, 93%, 52%) 100%);
+    --gradient-cyan: linear-gradient(135deg, hsl(180 85% 50%) 0%, hsl(180 85% 60%) 100%);
+    --gradient-sky: linear-gradient(135deg, hsl(200 90% 60%) 0%, hsl(200 90% 70%) 100%);
+    --gradient-violet: linear-gradient(135deg, hsl(270 75% 65%) 0%, hsl(270 75% 75%) 100%);
+    --gradient-green: linear-gradient(135deg, hsl(152 100% 39%) 0%, hsl(152 100% 60%) 100%);
+
+
+    --shadow-sm: 0 1px 2px 0 hsl(224 71% 4% / 0.05);
+    --shadow-md: 0 4px 6px -1px hsl(224 71% 4% / 0.1), 0 2px 4px -2px hsl(224 71% 4% / 0.1);
+    --shadow-lg: 0 10px 15px -3px hsl(224 71% 4% / 0.1), 0 4px 6px -4px hsl(224 71% 4% / 0.1);
+    --shadow-glow: 0 0 40px hsl(234 89% 54% / 0.15);
+    --shadow-accent-glow: 0 0 40px hsl(168 84% 40% / 0.2);
+
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 224 71% 4%;
+    --sidebar-primary: 234 89% 54%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 220 14% 96%;
+    --sidebar-accent-foreground: 224 71% 4%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 234 89% 54%;
+
+    --card-bg-1: 258 83% 91%;
+    --card-bg-2: 82 66% 78%;
+    --card-bg-3: 221 56% 92%;
+    --card-bg-4: 37 100% 82%;
+    --card-bg-5: 191 82% 85%;
+    --card-bg-6: 4 75% 94%;
+    --card-bg-7: 55 100% 85%;
+    --card-bg-8: 165 75% 90%;
+    --card-bg-9: 294 100% 93%;
+    --card-bg-10: 99 68% 90%;
+    --card-bg-11: 215 100% 92%;
+    --card-bg-12: 42 100% 92%;
+    --card-bg-13: 171 100% 91%;
+    --card-bg-14: 351 100% 93%;
+    --card-bg-15: 262 100% 92%;
+    --card-bg-16: 50 100% 89%;
+    --card-bg-17: 160 100% 92%;
+    --card-bg-18: 20 74% 93%;
+    --card-bg-19: 215 100% 92%;
+    --card-bg-20: 81 100% 92%;
+    --card-bg-21: 269 100% 92%;
+    --card-bg-22: 81 88% 80%;
+    --card-bg-23: 213 97% 87%;
+    --card-bg-24: 53 98% 77%;
+
+    /* === Card Heading/Text Colors === */
+    --card-text-1: 262 57% 54%;
+    --card-text-2: 82 96% 26%;
+    --card-text-3: 225 7% 29%;
+    --card-text-4: 40 76% 35%;
+    --card-text-5: 195 99% 44%;
+    --card-text-6: 6 47% 51%;
+    --card-text-7: 55 86% 29%;
+    --card-text-8: 165 98% 30%;
+    --card-text-9: 296 46% 46%;
+    --card-text-10: 93 69% 29%;
+    --card-text-11: 212 58% 38%;
+    --card-text-12: 42 73% 37%;
+    --card-text-13: 164 84% 27%;
+    --card-text-14: 350 52% 47%;
+    --card-text-15: 257 58% 55%;
+    --card-text-16: 52 79% 29%;
+    --card-text-17: 163 82% 31%;
+    --card-text-18: 14 55% 45%;
+    --card-text-19: 219 46% 44%;
+    --card-text-20: 76 73% 29%;
+    --card-text-21: 272 72% 47%;
+    --card-text-22: 86 78% 27%;
+    --card-text-23: 217 19% 27%;
+    --card-text-24: 35 92% 33%;
+  }
+
+  .dark {
+    --background: 224 71% 4%;
+    --foreground: 220 14% 96%;
+
+    --card: 224 50% 8%;
+    --card-foreground: 220 14% 96%;
+
+    --popover: 224 50% 8%;
+    --popover-foreground: 220 14% 96%;
+
+    --primary: 234 89% 64%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 224 40% 12%;
+    --secondary-foreground: 220 14% 96%;
+
+    --muted: 224 40% 12%;
+    --muted-foreground: 220 9% 60%;
+
+    --accent: 168 84% 45%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 224 40% 16%;
+    --input: 224 40% 16%;
+    --ring: 234 89% 64%;
+
+    --gradient-primary: linear-gradient(135deg, hsl(234 89% 64%) 0%, hsl(258 90% 70%) 100%);
+    --gradient-accent: linear-gradient(135deg, hsl(168 84% 45%) 0%, hsl(168 76% 55%) 100%);
+    --gradient-hero: linear-gradient(135deg, hsl(234 89% 64% / 0.15) 0%, hsl(168 84% 45% / 0.15) 100%);
+    --gradient-glass: linear-gradient(135deg, hsl(224 50% 8% / 0.9) 0%, hsl(224 50% 8% / 0.7) 100%);
+
+    --sidebar-background: 224 50% 8%;
+    --sidebar-foreground: 220 14% 96%;
+    --sidebar-primary: 234 89% 64%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 224 40% 12%;
+    --sidebar-accent-foreground: 220 14% 96%;
+    --sidebar-border: 224 40% 16%;
+    --sidebar-ring: 234 89% 64%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'Inter', sans-serif;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: 'DM Sans', sans-serif;
+  }
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-card/80 backdrop-blur-xl border border-border/50;
+  }
+
+  .text-gradient {
+    @apply bg-clip-text text-transparent;
+    background-image: var(--gradient-primary);
+  }
+
+  .text-gradient-accent {
+    @apply bg-clip-text text-transparent;
+    background-image: var(--gradient-accent);
+  }
+
+  .bg-gradient-primary {
+    background-image: var(--gradient-primary);
+  }
+
+  .bg-gradient-accent {
+    background-image: var(--gradient-accent);
+  }
+
+  .bg-gradient-hero {
+    background-image: var(--gradient-hero);
+  }
+
+  .shadow-glow {
+    box-shadow: var(--shadow-glow);
+  }
+
+  .shadow-accent-glow {
+    box-shadow: var(--shadow-accent-glow);
+  }
+}
+
+@layer components {
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+
+  .animate-fade-up {
+    animation: fadeUp 0.6s ease-out forwards;
+  }
+
+  .animate-fade-in {
+    animation: fadeIn 0.4s ease-out forwards;
+  }
+
+  .animate-scale-in {
+    animation: scaleIn 0.3s ease-out forwards;
+  }
+
+  .animate-slide-in-right {
+    animation: slideInRight 0.4s ease-out forwards;
+  }
+}
+
+@keyframes float {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
